@@ -6,7 +6,7 @@
   - [Product Backlog](Requirements/Product-Backlog)
   - [User Stories](Requirements/User-Stories)
 - [🏗️ Design](Design)
-  - [Design System‐Architecture](Design/System-Architecture)
+  - [Architecture](Design/System-Architecture)
   - [Database](Design/Database-Schema)
   - [API](Design/API-Design)
 - [💻 Implementation](Implementation)
