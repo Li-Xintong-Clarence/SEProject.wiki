@@ -7,11 +7,10 @@ This wiki documents all project artefacts: meeting notes, requirements, design, 
 
 | Name               | Role                          | Responsibilities                                      |
 |--------------------|-------------------------------|-------------------------------------------------------|
-| [Name 1]           | Scrum Master / Developer      | Facilitate Scrum, back‑end development                |
-| [Name 2]           | Developer                     | Front‑end (customer app), UI/UX                       |
-| [Name 3]           | Developer                     | Database, API design, testing                         |
-| [Name 4]           | Developer                     | Manager interface, build automation                   |
-| *(Add rows as needed)* |                           |                                                       |
+| [LI Xintong]           | Scrum Master / Developer      | Facilitate Scrum, back‑end development                |
+| [ZHONG Yuanxi]           | Developer                     | Front‑end (customer app), UI/UX                       |
+| [YANG Chengyi]           | Developer                     | Database, API design, testing                         |
+| [SHOU Qihan]           | Developer                     | Manager interface, build automation                   |
 
 ## 🚀 Quick Links
 
