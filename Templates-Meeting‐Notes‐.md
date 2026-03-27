@@ -52,7 +52,7 @@
 
 ---
 
-# Daily Stand-up Meeting – Sprint 1 (Example)
+# Daily Stand-up Meeting – Sprint 1 
 
 **Meeting Type:** Daily Stand-up  
 **Date:** 17 March 2026  
