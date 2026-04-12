@@ -4,7 +4,10 @@ We follow a **client‑server architecture** with a monolithic server (can later
 
 ## High‑Level Diagram
 
-![Architecture Diagram](https://via.placeholder.com/600x400?text=Insert+your+diagram+here)
+![Architecture Diagram]
+
+
+
 
 ## Components
 
