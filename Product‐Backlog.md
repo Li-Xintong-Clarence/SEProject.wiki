@@ -1,4 +1,7 @@
-# Final Backlog Status
+# 📋 Product Backlog
+
+Full list of requirements for the Central Leeds E‑Scooter Hire system.  
+Items are marked **Functional (F)** or **Non‑functional (N)**, and **Priority 1 (high)** / **2 (medium)** / **3 (low)**.
 
 This table shows the status of every backlog item at the end of the project.
 
