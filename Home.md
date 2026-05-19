@@ -55,6 +55,6 @@ Operators can configure scooter details, view weekly income graphs by rental dur
 - [Team Members & Process](Team‐Process) – Role division, usage, Git conventions  
 - [Meeting Minutes](Meeting‐Minutes) – Sprint planning, review, retrospective notes  
 - [Technical Decisions](Technical‐Decisions) – Tech stack, security choices, API design 
-- [User Quick Guide](User‐Manual-Customer‐App‐Guide) - A Quick Start
+- [User Quick Guide](User‐Manual‐Customer‐App‐Guide) - A Quick Start
 
 *Last updated: 2026-05-19*
