@@ -54,6 +54,6 @@ Operators can configure scooter details, view weekly income graphs by rental dur
 - [Test Plan](Testing‐Strategy) – Testing strategy, test cases, coverage  
 - [Team Members & Process](Team‐Process) – Role division, usage, Git conventions  
 - [Meeting Minutes](link) – Sprint planning, review, retrospective notes  
-- [Technical Decisions](Technical Decisions) – Tech stack, security choices, API design  
+- [Technical Decisions](Technical-Decisions) – Tech stack, security choices, API design  
 
 *Last updated: 2026-05-19*
