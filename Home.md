@@ -52,7 +52,7 @@ Operators can configure scooter details, view weekly income graphs by rental dur
 - [User Stories](User‐Stories) – Each feature as a user story with acceptance tests  
 - [Design Documents](Design-Documents) – This section contains all design artefacts for the E‑Scooter Hire System.  
 - [Test Plan](link) – Testing strategy, test cases, coverage  
-- [Team Process](link) – Role division, Kanban usage, Git conventions  
+- [Team Members & Process](Team Members & Process) – Role division, usage, Git conventions  
 - [Meeting Minutes](link) – Sprint planning, review, retrospective notes  
 - [Technical Decisions](link) – Tech stack, security choices, API design  
 
