@@ -9,6 +9,7 @@ A typical backend request follows this layered flow:
 3. Service calls **Mapper** layer if persistence is needed.
 4. Mapper executes SQL against **MySQL** database.
 5. Result propagates back to client as JSON response.
+<img width="524" height="656" alt="image" src="https://github.com/user-attachments/assets/b6598ebe-71b5-4c61-9757-1fe19c0aa466" />
 
 ## 2. Authentication Module
 
