@@ -71,7 +71,7 @@
 | Sprint Review | Friday (end of sprint) | 15:00 – 16:00 | 1 hour | Teams (demo to PO) | Demo + feedback |
 | Retrospective | Immediately after review | 16:00 – 16:30 | 30 min | Teams | Retro notes |
 
-All meeting minutes are available in [Meeting Minutes](Meeting-Minutes).
+All meeting minutes are available in [Meeting Minutes](Meeting‐Minutes).
 
 ## Team Availability
 
