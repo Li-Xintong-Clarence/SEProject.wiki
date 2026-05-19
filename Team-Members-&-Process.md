@@ -58,7 +58,7 @@
 | Channel | Purpose | Link / Access |
 |---------|---------|----------------|
 | Wechat Group | Daily messaging, video calls, quick questions | |
-| GitHub Issues | Task tracking, bug reports, feature requests | [Issues](https://github.com/your-repo/issues) |
+| GitHub Issues | Task tracking, bug reports, feature requests | [Issues](https://github.com/Li-Xintong-Clarence/SEProject.git) |
 | GitHub Wiki | Permanent documentation (meeting minutes, design, test plans) | [Wiki Home](Home) |
 | Email | Official communication with Product Owner and module staff | Individual emails above |
 
