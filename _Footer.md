@@ -1,3 +1,3 @@
 ---
-*Maintained by the team. For questions, contact [Scrum Master Name](Project-Overview/Team-Members).  
-Last updated: [Current Date]*
+*Maintained by the team. For questions, contact [Xintong LI](Project-Overview/Team-Members).  
+Last updated: [2026-05-19]*
