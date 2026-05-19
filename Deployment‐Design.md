@@ -57,8 +57,9 @@ Backend API: http://localhost:8080
 
 ## 5. Notes
 
-Though no cloud deployment required – everything runs locally, we still have the cloud deployment, but no funding so this is just temporary:http://47.108.188.221:8081/login
+Though no cloud deployment required – everything runs locally, we still have the cloud deployment, but no funding so this is just temporary.http://47.108.188.221:8081/login
 Email confirmation is simulated (printed to console or logged).
 Payment is simulated (no real gateway).
 Map uses AMap API – an internet connection is required to load the map.
+
 *Last updated: 2026-05-19*
