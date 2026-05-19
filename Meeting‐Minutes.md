@@ -6,8 +6,8 @@ Detailed notes for each sprint can be found below:
 
 - [Sprint 1 Meeting Notes](Meeting‐Notes‐sprint1)
 - [Sprint 2 Meeting Notes](Meeting‐Notes‐sprint2)
-- [Sprint 3 Meeting Notes](Meeting-Notes-sprint3)
-- [Sprint 4 Meeting Notes](Meeting-Notes-sprint4)
+- [Sprint 3 Meeting Notes](Meeting‐Notes‐sprint3)
+- [Sprint 4 Meeting Notes](Meeting‐Notes‐sprint4)
 
 ---
 
