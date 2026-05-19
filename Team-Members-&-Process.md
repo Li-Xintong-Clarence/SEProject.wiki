@@ -4,50 +4,63 @@
 
 | Name | GitHub Username | Role | Responsibilities | Contact |
 |------|----------------|------|------------------|---------|
-| LI Xintong | [@li-xintong](https://github.com/li-xintong) | Scrum Master | Facilitate Scrum events, manage product backlog, maintain Wiki & issue tracker, coordinate team communication, remove impediments | xintong.li@student.leeds.ac.uk |
-| ZHONG Yuanxi | [@zhongyuanxi](https://github.com/zhongyuanxi) | Backend Developer | Design and implement backend (Node.js/Express), SQLite database schema and queries, API endpoints for rentals/payments/statistics, authentication logic | yuanxi.zhong@student.leeds.ac.uk |
-| YANG Chengyi | [@yangchengyi](https://github.com/yangchengyi) | Frontend Developer | Build customer and manager UI (EJS/HTML/CSS), integrate map (AMap/Leaflet), implement payment simulation, ensure responsive design and accessibility | chengyi.yang@student.leeds.ac.uk |
-| SHOU Qihan | [@shouqihan](https://github.com/shouqihan) | Test Engineer | Write automated tests (Jest, Supertest, Playwright), set up CI/CD pipeline (GitHub Actions), produce test reports, perform code quality and concurrency testing | qihan.shou@student.leeds.ac.uk |
-
-> **Note**: GitHub usernames are placeholders – replace with actual usernames if different.
+| LI Xintong | [@Li-Xintong-Clarence](https://github.com/Li-Xintong-Clarence) | Scrum Master | Facilitate Scrum events, manage backlog, maintain Wiki & issue tracker, coordinate communication, remove impediments | 417972152@qq.com |
+| ZHONG Yuanxi | [@zhongyuanxi](https://github.com/zhongyuanxi) | Backend Developer | Design backend (Spring Boot), MySQL database, MyBatis ORM, REST APIs for bookings/payments/statistics, authentication | 18990007788@189.cn |
+| YANG Chengyi | [@CoTToin](https://github.com/CoTToin) | Frontend Developer | Build Vue 3 frontend (Composition API), Element Plus UI, integrate AMap & ECharts, payment simulation, responsive design | 3388958887@qq.com |
+| SHOU Qihan | [@sakabanjiayu6](https://github.com/sakabanjiayu6) | Test Engineer | Write tests (JUnit, MockMvc, Playwright), CI/CD pipeline, test reports, code quality & concurrency testing | (provided upon request) |
 
 ## Role Descriptions
 
 ### Scrum Master (LI Xintong)
 - Facilitates sprint planning, daily stand‑ups, sprint reviews, and retrospectives.
-- Ensures the team follows Scrum practices and keeps meetings on track.
-- Manages the GitHub Wiki and ensures all documentation is complete and up‑to‑date.
-- Tracks meeting attendance and task deadlines; investigates missed deadlines.
+- Ensures Scrum practices are followed and meetings stay on track.
+- Manages GitHub Wiki and ensures complete, up‑to‑date documentation.
+- Tracks attendance and deadlines; investigates missed deadlines.
 - This role involves slightly less development work than other team members (as per project brief).
 
 ### Backend Developer (ZHONG Yuanxi)
-- Develops server‑side logic using Node.js and Express.
-- Designs and maintains SQLite database schema and writes queries.
-- Implements RESTful API endpoints for booking, payment simulation, income statistics, and configuration.
-- Handles authentication and session management.
-- Collaborates with frontend on API contracts.
+- Develops server‑side logic using **Spring Boot 3.2.0** and **Java 17**.
+- Designs and maintains **MySQL 8.x** database schema; uses **MyBatis 3.0.3** as ORM.
+- Implements RESTful API endpoints for booking, payment simulation, income statistics, scooter configuration.
+- Handles authentication (session or JWT) and security (password hashing).
+- Collaborates with frontend on API contracts; builds with **Maven**.
 
 ### Frontend Developer (YANG Chengyi)
-- Builds responsive web interfaces for customers and managers using EJS, Tailwind CSS, and vanilla JavaScript.
-- Integrates third‑party libraries: Chart.js for income graphs, Leaflet/AMap for scooter locations.
-- Implements payment simulation form and client‑side validation.
-- Ensures UI meets accessibility standards (WCAG 2.1 AA).
+- Builds responsive web interfaces using **Vue 3 (Composition API)**, **Vite**, and **Element Plus**.
+- Manages state with **Pinia** and routing with **Vue Router**.
+- Integrates third‑party libraries: **ECharts** for income graphs, **高德地图 (AMap)** for scooter locations.
+- Implements payment simulation form and client‑side validation (Axios for HTTP).
+- Ensures UI meets WCAG 2.1 AA accessibility standards.
 
 ### Test Engineer (SHOU Qihan)
 - Defines testing strategy (unit, integration, end‑to‑end).
-- Writes and maintains automated tests using Jest, Supertest (API), and Playwright (UI).
-- Sets up GitHub Actions for continuous integration – runs tests on every push.
+- Writes and maintains automated tests: **JUnit 5** & **MockMvc** for backend, **Playwright** for UI.
+- Sets up **GitHub Actions** for continuous integration – runs tests on every push.
 - Measures test coverage and produces test reports for each sprint.
 - Performs concurrency and performance testing.
+
+## Technology Stack
+
+| Layer       | Technology                                                          |
+|-------------|---------------------------------------------------------------------|
+| Backend     | Spring Boot 3.2.0, Java 17, MySQL 8.x, MyBatis 3.0.3, Maven         |
+| Frontend    | Vue 3 (Composition API), Vite, Element Plus, Pinia, Vue Router, Axios |
+| Charts      | ECharts 6.x                                                         |
+| Map         | 高德地图 (AMap)                                                     |
+| Testing     | JUnit 5, MockMvc, Playwright                                        |
+| CI/CD       | GitHub Actions                                                      |
+| Version control | Git + GitHub                                                     |
+| Project tracking | GitHub Issues + Projects (Kanban)                              |
+| Documentation | GitHub Wiki                                                      |
 
 ## Communication Channels
 
 | Channel | Purpose | Link / Access |
 |---------|---------|----------------|
-| Microsoft Teams | Daily messaging, video calls for planning/reviews, quick questions | [Team‑16 E‑Scooter Channel](https://teams.microsoft.com/l/channel/...) |
+| Wechat Group | Daily messaging, video calls, quick questions | |
 | GitHub Issues | Task tracking, bug reports, feature requests | [Issues](https://github.com/your-repo/issues) |
 | GitHub Wiki | Permanent documentation (meeting minutes, design, test plans) | [Wiki Home](Home) |
-| Email | Official communication with Product Owner and module staff | Individual email addresses above |
+| Email | Official communication with Product Owner and module staff | Individual emails above |
 
 ## Meeting Schedule (Sprint 1–3)
 
@@ -82,12 +95,12 @@ We follow the **feature branch workflow**:
 - Pull requests require at least one approval and all CI checks to pass before merging.
 - The Scrum Master or lead developer handles merging and conflict resolution.
 
-## Tools
+## Tools Summary
 
 - **Version control**: Git + GitHub
 - **Project tracking**: GitHub Issues + Projects (Kanban)
 - **CI/CD**: GitHub Actions (runs tests on push to `develop` and `main`)
 - **Documentation**: GitHub Wiki
-- **Local development**: Node.js, SQLite, npm scripts
+- **Local development**: IntelliJ IDEA (backend), VS Code (frontend), MySQL Workbench, Maven, Vite
 
 *Last updated: 2026-05-19*
