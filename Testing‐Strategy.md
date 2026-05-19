@@ -1,7 +1,7 @@
 # 🧪 Testing Strategy
 
 This document defines the **testing approach**, **tools**, **environments**, and **quality goals** for the E‑Scooter Hire System.  
-
+See more details[test(1).docx](https://github.com/user-attachments/files/28005123/test.1.docx)
 
 ---
 
@@ -182,3 +182,4 @@ The following artefacts are produced and stored in the GitHub Wiki:
 | **CI Logs**                        | GitHub Actions run history                   |
 
 *Last updated: 2026-05-19*
+
