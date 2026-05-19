@@ -2,6 +2,7 @@
 
 This document defines the **testing approach**, **tools**, **environments**, and **quality goals** for the E‑Scooter Hire System.  
 
+For detailed test cases and execution reports, see the [Test Report](Test-Report) page.
 ---
 
 ## 1. Testing Levels (Test Pyramid)
