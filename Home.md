@@ -49,7 +49,7 @@ Operators can configure scooter details, view weekly income graphs by rental dur
 ## 🧭 Wiki Navigation
 
 - [Product Backlog](Product‐Backlog) – Full list of 32 features with priority and type  
-- [User Stories](link) – Each feature as a user story with acceptance tests  
+- [User Stories](User‐Stories) – Each feature as a user story with acceptance tests  
 - [Design Documents](link) – Architecture diagram, ER diagram, UI wireframes  
 - [Test Plan](link) – Testing strategy, test cases, coverage  
 - [Team Process](link) – Role division, Kanban usage, Git conventions  
