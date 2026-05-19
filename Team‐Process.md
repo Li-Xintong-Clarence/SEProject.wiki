@@ -95,7 +95,7 @@ We follow the **feature branch workflow**:
 - Pull requests require at least one approval and all CI checks to pass before merging.
 - The Scrum Master or lead developer handles merging and conflict resolution.
 
-*See [Coding Standards](Coding-Standards) for more information
+*See [Coding Standards](Coding‐Standards) for more information
 
 ## Tools Summary
 
