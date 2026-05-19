@@ -50,7 +50,7 @@ Operators can configure scooter details, view weekly income graphs by rental dur
 
 - [Product Backlog](Product‐Backlog) – Full list of 32 features with priority and type  
 - [User Stories](User‐Stories) – Each feature as a user story with acceptance tests  
-- [Design Documents](Design Documents) – This section contains all design artefacts for the E‑Scooter Hire System.  
+- [Design Documents](Design-Documents) – This section contains all design artefacts for the E‑Scooter Hire System.  
 - [Test Plan](link) – Testing strategy, test cases, coverage  
 - [Team Process](link) – Role division, Kanban usage, Git conventions  
 - [Meeting Minutes](link) – Sprint planning, review, retrospective notes  
