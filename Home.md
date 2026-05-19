@@ -1,33 +1,59 @@
 # 🛴 E‑Scooter Rental System – Project Wiki
 
-Welcome to the project wiki for the **Central Leeds E‑Scooter Hire** application.  
+Welcome to the project wiki for **Central Leeds E‑Scooter Hire**.  
 This wiki documents all project artefacts: meeting notes, requirements, design, testing, and user manuals.
 
 ## 👥 Team
 
 | Name               | Role                          | Responsibilities                                      |
 |--------------------|-------------------------------|-------------------------------------------------------|
-| [LI Xintong]           | Scrum Master / Developer      | Facilitate Scrum                |
-| [ZHONG Yuanxi]           | Developer                     | Front‑end (customer app), UI/UX  Database, API design,back‑end development                    |
-| [YANG Chengyi]           | Developer                     |  Front‑end (customer app), UI/UX                          |
-| [SHOU Qihan]           | Developer                     | Test engineering, build automation                   |
+| [LI Xintong]       | Scrum Master                  | Facilitate Scrum, manage backlog                      |
+| [ZHONG Yuanxi]     | Developer                     | back‑end (customer app), UI/UX, database, API design  |
+| [YANG Chengyi]     | Developer                     | Front‑end (customer app), UI/UX, payment simulation   |
+| [SHOU Qihan]       | Test Engineer                 | Test engineering, build automation, test reports      |
 
-## 🚀 Quick Links
+## 📖 Project Overview
 
-- [📅 Meeting Notes](Meeting-Notes)
-- [📋 Product Backlog](Requirements/Product-Backlog)
-- [👤 User Stories](Requirements/User-Stories)
-- [🏗️ System Design](Design/System-Architecture)
-- [🧪 Testing](Testing/Test-Strategy)
-- [📘 User Manual](User-Manual)
-- [✅ Final Backlog Status](Project-Management/Backlog-Status-Final)
+Central Leeds E‑Scooter Hire is a web‑based rental platform targeting **commuters, students, and tourists**.  
+Users can view available scooters, rent by the hour (1h/4h/day/week), make simulated card payments, and receive email confirmations.  
+Operators can configure scooter details, view weekly income graphs by rental duration, and manage fault feedback priorities.
 
-## 📌 Current Sprint
+## 🧑‍🤝‍🧑 User Personas
 
-- **Sprint 1** (start – end)  
-  Goal: *Set up project environment, implement user registration & login, basic booking.*  
-  [Sprint 1 Plan](Sprints/Sprint-1/Plan) | [Sprint 1 Board](https://github.com/your-org/your-repo/projects/1)
+| Persona            | Needs                                                                 |
+|--------------------|-----------------------------------------------------------------------|
+| Commuter           | Quick 1‑hour rental for daily commute; needs fast booking and history |
+| Student            | Student discount, occasional day‑rentals, simple payment              |
+| Tourist            | Visual map of nearby scooters; prefers weekly rental                  |
 
----
+## 💎 Value Proposition
 
-*Last updated: [Date]*
+> *Flexible pricing (1h/4h/day/week) plus detailed income analytics for operators – helping identify the most popular rental durations and days.*
+
+## ⚡ Core Features (Priority 1)
+
+- User login & account management  
+- View rental options with real‑time costs  
+- Book a scooter by ID and hire period  
+- Simulated card payment  
+- Email confirmation on booking  
+- Cancel booking (updates scooter status)  
+- Configure scooter details & costs  
+- View weekly income chart (by rental length)  
+
+## 🚀 Minimum Viable Product (MVP)
+
+**In scope:** All Priority‑1 features (16 items) + Priority‑2 features that support core flow (e.g., email confirmation, map display).  
+**Out of scope for V1:** Priority‑3 features (feedback priority escalation/high‑priority issues view).
+
+## 🧭 Wiki Navigation
+
+- [Product Backlog](link) – Full list of 32 features with priority and type  
+- [User Stories](link) – Each feature as a user story with acceptance tests  
+- [Design Documents](link) – Architecture diagram, ER diagram, UI wireframes  
+- [Test Plan](link) – Testing strategy, test cases, coverage  
+- [Team Process](link) – Role division, Kanban usage, Git conventions  
+- [Meeting Minutes](link) – Sprint planning, review, retrospective notes  
+- [Technical Decisions](link) – Tech stack, security choices, API design  
+
+*Last updated: 2026-05-19*
